@@ -420,11 +420,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.03",
+      "version": "1.04",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
       "size_mb": 34,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.03/FlagKnights.zip",
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.04/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -434,8 +434,8 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "• Новый экран победы: рыцарь вонзает меч в ступени собора, и за ним загорается витраж из флага победителя\n• Подарки, отправленные в последние секунды раунда, больше не теряются: они сработают в следующем раунде\n• Исправлено: если вылечить погибшего рыцаря сразу после боя у финиша, бой больше не начинается снова у финиша",
-        "en": "• New victory screen: the knight drives a sword into the cathedral steps and a stained-glass window of the winner's flag lights up behind\n• Gifts sent in the last seconds of a round are no longer lost: they take effect in the next round\n• Fixed: healing a fallen knight right after a fight near the finish no longer restarts the fight at the finish"
+        "ru": "• Кружащие клинки и двойной урон теперь длятся 3 секунды. Время клинков можно изменить в настройках\n• Повторный подарок обновляет время ускорения, кружащих клинков и двойного урона, а не прибавляет его к остатку",
+        "en": "• Orbiting blades and double damage now last 3 seconds. The blade time can be changed in the settings\n• A repeat gift now refreshes the time of the speed-up, orbiting blades and double damage instead of adding to what is left"
       },
       "changelogs": {
         "1.0": {
@@ -453,6 +453,10 @@
         "1.03": {
           "ru": "• Новый экран победы: рыцарь вонзает меч в ступени собора, и за ним загорается витраж из флага победителя\n• Подарки, отправленные в последние секунды раунда, больше не теряются: они сработают в следующем раунде\n• Исправлено: если вылечить погибшего рыцаря сразу после боя у финиша, бой больше не начинается снова у финиша",
           "en": "• New victory screen: the knight drives a sword into the cathedral steps and a stained-glass window of the winner's flag lights up behind\n• Gifts sent in the last seconds of a round are no longer lost: they take effect in the next round\n• Fixed: healing a fallen knight right after a fight near the finish no longer restarts the fight at the finish"
+        },
+        "1.04": {
+          "ru": "• Кружащие клинки и двойной урон теперь длятся 3 секунды. Время клинков можно изменить в настройках\n• Повторный подарок обновляет время ускорения, кружащих клинков и двойного урона, а не прибавляет его к остатку",
+          "en": "• Orbiting blades and double damage now last 3 seconds. The blade time can be changed in the settings\n• A repeat gift now refreshes the time of the speed-up, orbiting blades and double damage instead of adding to what is left"
         }
       },
       "guide": {
@@ -463,7 +467,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "6642a65c32b86b00bbf64ea536f612b7d189a823a5f333747f527e88f55d6386"
+      "sha256": "a021372d5e8ad25fc00e30444ab8110c346220950fa5ca0ed5daf60bf539e675"
     }
   ]
 }
