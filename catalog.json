@@ -412,11 +412,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.0",
+      "version": "1.01",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
       "size_mb": 35,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.0/FlagKnights.zip",
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.01/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -426,13 +426,17 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "• Первый релиз",
-        "en": "• First release"
+        "ru": "• Призрачных клинков по умолчанию теперь 10",
+        "en": "• Phantom blades now default to 10"
       },
       "changelogs": {
         "1.0": {
           "ru": "• Первый релиз",
           "en": "• First release"
+        },
+        "1.01": {
+          "ru": "• Призрачных клинков по умолчанию теперь 10",
+          "en": "• Phantom blades now default to 10"
         }
       },
       "guide": {
@@ -443,7 +447,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "460f007be57db7e4fdff2800a300da2f75c2789f291fe1fb4d50d14b0bc2028d"
+      "sha256": "17c5373c69ac103c7d6bfcfb9a49133d5d9728817e3d9e12efe7ef6131357e97"
     }
   ]
 }
