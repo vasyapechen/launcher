@@ -420,11 +420,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.01",
+      "version": "1.02",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
-      "size_mb": 35,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.01/FlagKnights.zip",
+      "size_mb": 34,
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.02/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -434,8 +434,8 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "• Призрачных клинков по умолчанию теперь 10",
-        "en": "• Phantom blades now default to 10"
+        "ru": "• Исправлено: рыцарь больше не застревает в яме с шипами во время боя",
+        "en": "• Fixed: a knight no longer gets stuck in a spike pit during a fight"
       },
       "changelogs": {
         "1.0": {
@@ -445,6 +445,10 @@
         "1.01": {
           "ru": "• Призрачных клинков по умолчанию теперь 10",
           "en": "• Phantom blades now default to 10"
+        },
+        "1.02": {
+          "ru": "• Исправлено: рыцарь больше не застревает в яме с шипами во время боя",
+          "en": "• Fixed: a knight no longer gets stuck in a spike pit during a fight"
         }
       },
       "guide": {
@@ -455,7 +459,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "17c5373c69ac103c7d6bfcfb9a49133d5d9728817e3d9e12efe7ef6131357e97"
+      "sha256": "320c74b3dd37351031bc0410ed0c6239d3e17e961ba64081acd1e933da451f27"
     }
   ]
 }
