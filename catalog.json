@@ -420,11 +420,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.02",
+      "version": "1.03",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
       "size_mb": 34,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.02/FlagKnights.zip",
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.03/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -434,8 +434,8 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "• Исправлено: рыцарь больше не застревает в яме с шипами во время боя",
-        "en": "• Fixed: a knight no longer gets stuck in a spike pit during a fight"
+        "ru": "• Новый экран победы: рыцарь вонзает меч в ступени собора, и за ним загорается витраж из флага победителя\n• Подарки, отправленные в последние секунды раунда, больше не теряются: они сработают в следующем раунде\n• Исправлено: если вылечить погибшего рыцаря сразу после боя у финиша, бой больше не начинается снова у финиша",
+        "en": "• New victory screen: the knight drives a sword into the cathedral steps and a stained-glass window of the winner's flag lights up behind\n• Gifts sent in the last seconds of a round are no longer lost: they take effect in the next round\n• Fixed: healing a fallen knight right after a fight near the finish no longer restarts the fight at the finish"
       },
       "changelogs": {
         "1.0": {
@@ -449,6 +449,10 @@
         "1.02": {
           "ru": "• Исправлено: рыцарь больше не застревает в яме с шипами во время боя",
           "en": "• Fixed: a knight no longer gets stuck in a spike pit during a fight"
+        },
+        "1.03": {
+          "ru": "• Новый экран победы: рыцарь вонзает меч в ступени собора, и за ним загорается витраж из флага победителя\n• Подарки, отправленные в последние секунды раунда, больше не теряются: они сработают в следующем раунде\n• Исправлено: если вылечить погибшего рыцаря сразу после боя у финиша, бой больше не начинается снова у финиша",
+          "en": "• New victory screen: the knight drives a sword into the cathedral steps and a stained-glass window of the winner's flag lights up behind\n• Gifts sent in the last seconds of a round are no longer lost: they take effect in the next round\n• Fixed: healing a fallen knight right after a fight near the finish no longer restarts the fight at the finish"
         }
       },
       "guide": {
@@ -459,7 +463,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "320c74b3dd37351031bc0410ed0c6239d3e17e961ba64081acd1e933da451f27"
+      "sha256": "6642a65c32b86b00bbf64ea536f612b7d189a823a5f333747f527e88f55d6386"
     }
   ]
 }
