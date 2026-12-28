@@ -420,11 +420,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.05",
+      "version": "1.06",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
       "size_mb": 34,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.05/FlagKnights.zip",
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.06/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -434,8 +434,8 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "• Добивание: если бой двоих длится дольше 30 секунд, последний удар показан крупным планом. Подарок в последний момент может спасти бойца\n• Гибель рыцаря, прошедшего часть пути, теперь видна в долгом замедлении, и только потом экран темнеет\n• После 90% пути звучат барабаны, экран темнеет по краям, а ворота разгораются\n• Когда лидер на волоске от гибели, его полоска здоровья пульсирует красным: самое время спасти его подарком",
-        "en": "• Finishing blow: if a duel lasts longer than 30 seconds, the last hit is shown in close-up. A gift at the last moment can save the fighter\n• The fall of a knight who has already covered part of the way is now shown in long slow motion before the screen fades\n• After 90% of the way drums start, the screen edges darken and the gates light up\n• When the leader is about to fall, their health bar pulses red: the perfect time to save them with a gift"
+        "ru": "• Добивание крупным планом теперь бывает и в коротких боях, если у погибшего бойца в этом бою было хотя бы 100 здоровья\n• Свечение от лечения теперь позади рыцаря и не закрывает его",
+        "en": "• The close-up finishing blow now also happens in short duels if the fallen fighter had at least 100 health during that duel\n• The healing glow is now behind the knight and no longer covers them"
       },
       "changelogs": {
         "1.0": {
@@ -461,6 +461,10 @@
         "1.05": {
           "ru": "• Добивание: если бой двоих длится дольше 30 секунд, последний удар показан крупным планом. Подарок в последний момент может спасти бойца\n• Гибель рыцаря, прошедшего часть пути, теперь видна в долгом замедлении, и только потом экран темнеет\n• После 90% пути звучат барабаны, экран темнеет по краям, а ворота разгораются\n• Когда лидер на волоске от гибели, его полоска здоровья пульсирует красным: самое время спасти его подарком",
           "en": "• Finishing blow: if a duel lasts longer than 30 seconds, the last hit is shown in close-up. A gift at the last moment can save the fighter\n• The fall of a knight who has already covered part of the way is now shown in long slow motion before the screen fades\n• After 90% of the way drums start, the screen edges darken and the gates light up\n• When the leader is about to fall, their health bar pulses red: the perfect time to save them with a gift"
+        },
+        "1.06": {
+          "ru": "• Добивание крупным планом теперь бывает и в коротких боях, если у погибшего бойца в этом бою было хотя бы 100 здоровья\n• Свечение от лечения теперь позади рыцаря и не закрывает его",
+          "en": "• The close-up finishing blow now also happens in short duels if the fallen fighter had at least 100 health during that duel\n• The healing glow is now behind the knight and no longer covers them"
         }
       },
       "guide": {
@@ -471,7 +475,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "8a1e220cd2ca712f11d4a47b60dc6d43db0bd6c3567456183eead33b2aaf47b6"
+      "sha256": "b9f93aa9e051fc7626f31a09e793df826003e8484bdc37370c2d30287ca57c30"
     }
   ]
 }
