@@ -420,11 +420,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.06",
+      "version": "1.07",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
       "size_mb": 34,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.06/FlagKnights.zip",
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.07/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -434,8 +434,8 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "• Добивание крупным планом теперь бывает и в коротких боях, если у погибшего бойца в этом бою было хотя бы 100 здоровья\n• Свечение от лечения теперь позади рыцаря и не закрывает его",
-        "en": "• The close-up finishing blow now also happens in short duels if the fallen fighter had at least 100 health during that duel\n• The healing glow is now behind the knight and no longer covers them"
+        "ru": "🎄 Новый стиль «Новогодняя ночь»: пять зимних миров, северное сияние, снег, ёлки и гирлянды\n🎅 Рыцари в новогодних колпаках\n🎆 Салют на финише и праздничный экран победы",
+        "en": "🎄 New “New Year Night” style: five winter worlds, northern lights, snow, fir trees and garlands\n🎅 Knights wear Santa hats\n🎆 Fireworks at the finish and a festive victory screen"
       },
       "changelogs": {
         "1.0": {
@@ -465,6 +465,10 @@
         "1.06": {
           "ru": "• Добивание крупным планом теперь бывает и в коротких боях, если у погибшего бойца в этом бою было хотя бы 100 здоровья\n• Свечение от лечения теперь позади рыцаря и не закрывает его",
           "en": "• The close-up finishing blow now also happens in short duels if the fallen fighter had at least 100 health during that duel\n• The healing glow is now behind the knight and no longer covers them"
+        },
+        "1.07": {
+          "ru": "🎄 Новый стиль «Новогодняя ночь»: пять зимних миров, северное сияние, снег, ёлки и гирлянды\n🎅 Рыцари в новогодних колпаках\n🎆 Салют на финише и праздничный экран победы",
+          "en": "🎄 New “New Year Night” style: five winter worlds, northern lights, snow, fir trees and garlands\n🎅 Knights wear Santa hats\n🎆 Fireworks at the finish and a festive victory screen"
         }
       },
       "guide": {
@@ -475,7 +479,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "b9f93aa9e051fc7626f31a09e793df826003e8484bdc37370c2d30287ca57c30"
+      "sha256": "e7fd29fef20ea337558343cb1ae87b99e7afa66251d93c41d1e8a995370b3384"
     }
   ]
 }
