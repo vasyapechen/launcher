@@ -420,11 +420,11 @@
     {
       "id": "flagknights",
       "name": "Flag Knights",
-      "version": "1.07",
+      "version": "1.08",
       "description": "Страны-рыцари бегут через подземные миры к финишу. Чужая страна падает с неба — бой каждый с каждым, выбитый теряет весь путь",
       "description_en": "Country knights run through underground worlds to the finish. A rival country drops from the sky — a free-for-all fight, and whoever is knocked out loses all progress",
       "size_mb": 34,
-      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.07/FlagKnights.zip",
+      "download_url": "https://github.com/vasyapechen/flagknights-dist/releases/download/v1.08/FlagKnights.zip",
       "thumbnail": "",
       "tiers_required": [
         "basic",
@@ -434,8 +434,8 @@
       "early_access_days": 14,
       "is_new": true,
       "changelog": {
-        "ru": "🎄 Новый стиль «Новогодняя ночь»: пять зимних миров, северное сияние, снег, ёлки и гирлянды\n🎅 Рыцари в новогодних колпаках\n🎆 Салют на финише и праздничный экран победы",
-        "en": "🎄 New “New Year Night” style: five winter worlds, northern lights, snow, fir trees and garlands\n🎅 Knights wear Santa hats\n🎆 Fireworks at the finish and a festive victory screen"
+        "ru": "• Место и размер флагов стран теперь настраиваются в разделе «Картинки подарков», там же появился предпросмотр\n• Скорость боя можно менять прямо во время игры, ползунок в боковой панели\n• Исправлено: картинки подарков могли не появиться, пока не обновишь страницу",
+        "en": "• The position and size of country flags are now set in the “Gift images” section, which also has a preview\n• Fight speed can be changed during the game with a slider in the side panel\n• Fixed: gift images could stay hidden until the page was refreshed"
       },
       "changelogs": {
         "1.0": {
@@ -469,6 +469,10 @@
         "1.07": {
           "ru": "🎄 Новый стиль «Новогодняя ночь»: пять зимних миров, северное сияние, снег, ёлки и гирлянды\n🎅 Рыцари в новогодних колпаках\n🎆 Салют на финише и праздничный экран победы",
           "en": "🎄 New “New Year Night” style: five winter worlds, northern lights, snow, fir trees and garlands\n🎅 Knights wear Santa hats\n🎆 Fireworks at the finish and a festive victory screen"
+        },
+        "1.08": {
+          "ru": "• Место и размер флагов стран теперь настраиваются в разделе «Картинки подарков», там же появился предпросмотр\n• Скорость боя можно менять прямо во время игры, ползунок в боковой панели\n• Исправлено: картинки подарков могли не появиться, пока не обновишь страницу",
+          "en": "• The position and size of country flags are now set in the “Gift images” section, which also has a preview\n• Fight speed can be changed during the game with a slider in the side panel\n• Fixed: gift images could stay hidden until the page was refreshed"
         }
       },
       "guide": {
@@ -479,7 +483,7 @@
         "video": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/preview.mp4",
         "poster": "https://raw.githubusercontent.com/vasyapechen/launcher/main/media/flagknights/poster.jpg"
       },
-      "sha256": "e7fd29fef20ea337558343cb1ae87b99e7afa66251d93c41d1e8a995370b3384"
+      "sha256": "562874bf0d29337e861f34a4cf9107cbf84a2abbeda6ed56274d73d9c057f43b"
     }
   ]
 }
